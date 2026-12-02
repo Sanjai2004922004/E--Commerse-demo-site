@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brewroom | Specialty Coffee, Tea and Brewing Gear</title>
+<meta name="description" content="Brewroom is an Indian specialty coffee and tea store. Single-estate beans, loose-leaf teas and brewing gear, delivered fresh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1612;--bean:#3a2418;--cream:#faf5ec;--paper:#fffdf9;--line:#e8dccb;--muted:#6f6154;--clay:#c1502e;--clay-d:#a3401f;--sage:#5d7a5a;--gold:#d9a441;
+--serif:'Fraunces',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--r:16px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%;display:block}button{font:inherit;color:inherit;cursor:pointer}ul{list-style:none}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1280px,94%);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.015em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:.95rem;padding:14px 26px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;transition:.25s var(--ease)}
+.btn:hover{background:var(--clay);border-color:var(--clay);transform:translateY(-2px)}
+.btn.clay{background:var(--clay);border-color:var(--clay)}.btn.clay:hover{background:var(--clay-d);border-color:var(--clay-d)}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.full{width:100%}.btn[disabled]{opacity:.45;pointer-events:none}
+.ph{position:relative;overflow:hidden;background:var(--g,linear-gradient(135deg,#d9c1a1,#a8794f))}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.ph span{position:absolute;inset:0;display:grid;place-items:center;font:italic 1.4rem var(--serif);color:rgba(255,255,255,.55);text-align:center;padding:14px}
+
+/* header */
+.promo{background:var(--bean);color:#f3e6d2;font-size:.82rem;text-align:center;padding:9px 12px;font-weight:600}
+.promo b{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,249,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:72px}
+.logo{font:600 1.8rem var(--serif);text-decoration:none;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--clay);display:block}
+nav.main{display:flex;gap:26px;margin-left:12px}
+nav.main a{text-decoration:none;font-weight:600;font-size:.92rem;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--clay)}
+.search{flex:1;max-width:420px;margin-left:auto;position:relative}
+.search input{width:100%;font:inherit;padding:11px 18px 11px 44px;border:1.5px solid var(--line);border-radius:99px;background:var(--cream)}
+.search input:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--ink);background:#fff}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:2}
+.ico{position:relative;width:46px;height:46px;border-radius:50%;border:0;background:transparent;display:grid;place-items:center;transition:.2s}
+.ico:hover{background:var(--cream)}
+.ico svg{width:23px;height:23px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cnt{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:10px;background:var(--clay);color:#fff;font-size:.72rem;font-weight:800;display:grid;place-items:center;padding:0 5px;transition:transform .3s}
+.cnt.bump{transform:scale(1.4)}.cnt:empty{display:none}
+.menuBtn{display:none}
+
+/* hero */
+.hero{background:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:clamp(40px,6vw,80px) 0}
+.hero small{font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);font-size:.78rem}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.2rem);margin:14px 0 20px}
+.hero h1 em{font-style:italic;color:var(--clay)}
+.hero p{color:var(--muted);max-width:46ch;font-size:1.1rem;margin-bottom:30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .proof{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+.hero .proof b{display:block;font:400 1.6rem var(--serif);color:var(--ink)}
+.hv{position:relative;aspect-ratio:1/1.02}
+.hv .ph{position:absolute;border-radius:var(--r)}
+.hv .a{inset:0 18% 14% 0;border-radius:200px 200px var(--r) var(--r)}
+.hv .b{right:0;bottom:0;width:46%;aspect-ratio:1;border:8px solid var(--cream);border-radius:50%}
+.stamp{position:absolute;left:-6px;bottom:8%;background:var(--ink);color:#fff;border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font:italic 1rem/1.15 var(--serif);padding:12px;transform:rotate(-8deg);z-index:2}
+
+/* perks */
+.perks{border-bottom:1px solid var(--line)}
+.perks .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 0}
+.perk{display:flex;gap:12px;align-items:center;font-size:.9rem}
+.perk svg{flex:none;width:34px;height:34px;stroke:var(--clay);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.perk b{display:block;font-size:.93rem}.perk span{color:var(--muted);font-size:.83rem}
+
+/* shop */
+#shop{padding:70px 0 40px}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.shead h2{font-size:clamp(2rem,4vw,3rem)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:9px 20px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:.88rem;transition:.2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.shop{display:grid;grid-template-columns:250px 1fr;gap:36px;align-items:start}
+.filters{position:sticky;top:96px;border:1px solid var(--line);border-radius:var(--r);padding:22px;background:#fff}
+.filters h3{font:800 .8rem var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;color:var(--muted)}
+.fg{margin-bottom:24px}
+.fg label{display:flex;gap:10px;align-items:center;padding:5px 0;font-size:.93rem;cursor:pointer}
+.fg input[type=checkbox],.fg input[type=radio]{accent-color:var(--clay);width:17px;height:17px}
+.fg input[type=range]{width:100%;accent-color:var(--clay)}
+.pv{display:flex;justify-content:space-between;font-size:.86rem;color:var(--muted);margin-top:4px}
+.tool{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.tool span{color:var(--muted);font-size:.92rem}
+.tool select{font:inherit;font-weight:600;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.fbtn{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;position:relative}
+.card .ph{aspect-ratio:1;border-radius:var(--r);cursor:pointer}
+.card:hover .ph img{transform:scale(1.06)}
+.bdg{position:absolute;top:12px;left:12px;z-index:2;background:var(--ink);color:#fff;font-size:.72rem;font-weight:800;padding:4px 11px;border-radius:99px}
+.bdg.sale{background:var(--clay)}.bdg.out{background:#fff;color:var(--ink)}
+.wish{position:absolute;top:8px;right:8px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;transition:.2s}
+.wish:hover{transform:scale(1.1)}
+.wish svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:2}
+.wish[aria-pressed=true] svg{fill:var(--clay);stroke:var(--clay)}
+.quick{position:static;margin-top:10px}
+.card:hover .quick,.card:focus-within .quick{transform:none}
+.meta{padding:14px 2px 0;flex:1;display:flex;flex-direction:column}
+.cat{font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.meta h3{font:600 1.2rem var(--serif);margin:3px 0 4px;cursor:pointer}
+.meta h3:hover{color:var(--clay)}
+.note{font-size:.88rem;color:var(--muted)}
+.stars{color:var(--gold);font-size:.85rem;letter-spacing:2px;margin-top:6px}
+.stars small{color:var(--muted);letter-spacing:0;margin-left:4px;font-size:.8rem}
+.pr{margin-top:auto;padding-top:10px;font-weight:800;font-size:1.08rem}
+.pr s{color:var(--muted);font-weight:500;font-size:.9rem;margin-left:6px}
+.empty{grid-column:1/-1;text-align:center;padding:70px 20px;color:var(--muted)}
+.empty h3{font-size:1.8rem;color:var(--ink);margin-bottom:8px}
+
+/* story + reviews + news */
+.story{background:var(--bean);color:#f3e6d2;margin-top:50px}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center;padding:clamp(50px,7vw,100px) 0}
+.story .ph{aspect-ratio:5/4;border-radius:var(--r)}
+.story h2{font-size:clamp(2rem,4vw,3.2rem);color:#fff;margin-bottom:16px}
+.story h2 em{color:var(--gold)}
+.story p{color:#d6c3a9;margin-bottom:14px}
+.story ul{margin:20px 0 28px}.story li{padding:7px 0 7px 28px;position:relative}
+.story li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.rev{padding:80px 0}
+.rev h2{font-size:clamp(2rem,4vw,3rem);text-align:center;margin-bottom:40px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rc{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:#fff}
+.rc p{font:400 1.12rem/1.5 var(--serif);margin:10px 0 18px}
+.rc cite{font-style:normal;font-size:.88rem;font-weight:700}.rc cite span{display:block;color:var(--muted);font-weight:500}
+.news{background:var(--cream);padding:60px 0;text-align:center}
+.news h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:8px}
+.news p{color:var(--muted);margin-bottom:22px}
+.nf{display:flex;gap:10px;max-width:480px;margin:0 auto}
+.nf input{flex:1;min-width:0;font:inherit;padding:14px 20px;border:1.5px solid var(--line);border-radius:99px}
+footer.site{background:var(--ink);color:#b9aa98;padding:64px 0 26px;font-size:.92rem}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}
+footer.site .logo{color:#fff;margin-bottom:12px}
+footer.site h4{color:#fff;font:400 1.15rem var(--serif);margin-bottom:12px}
+footer.site li{padding:4px 0}footer.site a{text-decoration:none}footer.site a:hover{color:var(--gold)}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid #38302a;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.82rem}
+
+/* overlays */
+.ov{position:fixed;inset:0;background:rgba(20,12,8,.55);z-index:90;opacity:0;pointer-events:none;transition:.3s}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);background:var(--paper);z-index:100;transform:translateX(100%);transition:.4s var(--ease);display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.25)}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:1.7rem}
+.x{width:42px;height:42px;border-radius:50%;border:0;background:var(--cream);font-size:1.4rem;line-height:1}
+.x:hover{background:var(--line)}
+.ship{padding:16px 24px;background:var(--cream);font-size:.88rem}
+.bar2{height:7px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}
+.bar2 i{display:block;height:100%;background:var(--sage);border-radius:4px;transition:width .5s var(--ease)}
+.lines{flex:1;overflow-y:auto;padding:6px 24px}
+.line{display:grid;grid-template-columns:78px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.line .ph{width:78px;height:78px;border-radius:12px}
+.line h4{font:600 1.05rem var(--serif)}.line small{color:var(--muted);display:block}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:99px;margin-top:8px}
+.qty button{width:32px;height:32px;border:0;background:transparent;font-size:1.1rem;border-radius:50%}
+.qty button:hover{background:var(--cream)}
+.qty output{min-width:26px;text-align:center;font-weight:800;font-size:.9rem}
+.line .rm{border:0;background:none;color:var(--muted);font-size:.8rem;text-decoration:underline;display:block;margin-top:6px;margin-left:auto}
+.line .lp{font-weight:800;text-align:right}
+.df{padding:18px 24px 24px;border-top:1px solid var(--line);background:#fff}
+.cp{display:flex;gap:8px;margin-bottom:6px}
+.cp input{flex:1;min-width:0;font:inherit;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;text-transform:uppercase}
+.cp button{padding:0 18px;border-radius:10px;border:1.5px solid var(--ink);background:transparent;font-weight:800}
+.cpm{font-size:.82rem;min-height:1.3em;margin-bottom:8px}.cpm.ok{color:var(--sage)}.cpm.bad{color:var(--clay)}
+.sum div{display:flex;justify-content:space-between;padding:3px 0;font-size:.93rem;color:var(--muted)}
+.sum .t{color:var(--ink);font-weight:800;font-size:1.15rem;padding-top:10px;margin-top:6px;border-top:1px solid var(--line)}
+.df .btn{margin-top:14px}
+.emptyc{text-align:center;padding:60px 20px;color:var(--muted)}.emptyc h3{font-size:1.6rem;color:var(--ink);margin-bottom:8px}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-46%);width:min(920px,94vw);max-height:92vh;overflow:auto;background:var(--paper);border-radius:22px;z-index:110;opacity:0;pointer-events:none;transition:.35s var(--ease)}
+.modal.on{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.modal .x{position:absolute;top:14px;right:14px;z-index:3}
+.qv{display:grid;grid-template-columns:1fr 1fr}
+.qv .ph{min-height:420px}
+.qb{padding:38px 34px}
+.qb h2{font-size:2.2rem;margin:4px 0 8px}
+.qb .pp{font-size:1.5rem;font-weight:800;margin:14px 0}
+.qb p{color:var(--muted)}
+.opt{margin:18px 0}
+.opt b{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts button{padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:.9rem}
+.opts button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.buyrow{display:flex;gap:12px;align-items:center;margin-top:22px}
+.buyrow .qty{margin:0}.buyrow .btn{flex:1}
+.facts{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.88rem;display:grid;gap:4px}
+.co{padding:34px;display:grid;grid-template-columns:1.2fr 1fr;gap:34px}
+.co h2{font-size:2rem;margin-bottom:18px;grid-column:1/-1}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-weight:800;font-size:.8rem;margin-bottom:5px}
+.fld input,.fld select{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.fld input:focus,.fld select:focus{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--ink)}
+.fld .e{color:var(--clay);font-size:.8rem;min-height:1.1em;margin-top:3px}
+.inv{border-color:var(--clay)!important}
+.pay{display:grid;gap:8px;margin-bottom:16px}
+.pay label{display:flex;gap:10px;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font-weight:600;cursor:pointer;font-size:.93rem}
+.pay input{accent-color:var(--clay)}
+.pay label:has(input:checked){border-color:var(--ink);background:var(--cream)}
+.os{background:var(--cream);border-radius:var(--r);padding:22px;align-self:start}
+.os h3{font:600 1.3rem var(--serif);margin-bottom:12px}
+.os .li{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;padding:6px 0}
+.os .li span{color:var(--muted)}
+.ok{text-align:center;padding:60px 34px}
+.ok svg{width:74px;margin:0 auto 16px}
+.ok h2{font-size:2.4rem;margin-bottom:8px}.ok p{color:var(--muted);margin-bottom:6px}
+.oid{display:inline-block;margin:14px 0 24px;padding:8px 20px;border:2px dashed var(--sage);border-radius:10px;font-weight:800;letter-spacing:.1em;color:var(--sage)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:13px 22px;border-radius:99px;font-weight:600;font-size:.92rem;z-index:200;transition:.4s var(--ease);max-width:92vw}
+.toast.on{transform:translate(-50%,0)}
+
+@media(max-width:1000px){
+  .shop{grid-template-columns:1fr}
+  .filters{position:fixed;top:0;left:0;bottom:0;width:min(320px,88vw);z-index:100;border-radius:0;overflow:auto;transform:translateX(-100%);transition:.4s var(--ease)}
+  .filters.on{transform:none}
+  .fbtn{display:inline-flex}
+  .perks .wrap{grid-template-columns:1fr 1fr}
+  .g3{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .quick{transform:none;position:static;margin-top:10px}
+}
+@media(max-width:860px){
+  nav.main{display:none}.menuBtn{display:grid}
+  .hero .wrap,.story .wrap{grid-template-columns:1fr}
+  .hv{max-width:460px}
+  .qv,.co{grid-template-columns:1fr}.qv .ph{min-height:300px}
+}
+@media(max-width:600px){
+  .bar{gap:8px}.logo{font-size:1.5rem}
+  .search{position:absolute;left:3%;right:3%;top:72px;max-width:none;display:none}
+  .search.on{display:block;z-index:5;padding:8px 0;background:var(--paper)}
+  .sbtn{display:grid!important}
+  .grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .meta h3{font-size:1.05rem}.note{display:none}
+  .perks .wrap{gap:14px}.f2{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}.nf{flex-direction:column}
+  .qb,.co{padding:24px 20px}.line{grid-template-columns:64px 1fr auto}.line .ph{width:64px;height:64px}
+}
+.sbtn{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="promo">Free shipping over <b>₹999</b> · Use code <b>BREW10</b> for 10% off your first order</div>
+<header>
+  <div class="wrap bar">
+    <button class="ico menuBtn" id="mb" aria-label="Open categories"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a href="#top" class="logo"><i></i>Brewroom</a>
+    <nav class="main" aria-label="Main"><a href="#shop" data-cat="all">Shop all</a><a href="#shop" data-cat="Coffee">Coffee</a><a href="#shop" data-cat="Tea">Tea</a><a href="#shop" data-cat="Gear">Gear</a><a href="#story">Our story</a></nav>
+    <div class="search" id="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search coffee, tea, gear" aria-label="Search products"></div>
+    <button class="ico sbtn" id="sb" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button class="ico" id="wb" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9.2C1.8 7 4 4 7 4c2 0 3.5 1 5 3 1.5-2 3-3 5-3 3 0 5.200 3 4 6.800-2 4.800-9 9.200-9 9.200Z"/></svg><span class="cnt" id="wc"></span></button>
+    <button class="ico" id="cb" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.200 11.400a1 1 0 0 1-1 .6H7.200a1 1 0 0 1-1-.6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cnt" id="cc"></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <small>New harvest is here</small>
+      <h1>Better mornings start <em>in the roastery.</em></h1>
+      <p>Single-estate coffee from Coorg and Chikmagalur, hand-rolled teas from Munnar and Darjeeling, roasted and packed the week you order.</p>
+      <div class="cta"><a class="btn clay" href="#shop">Shop the collection</a><a class="btn ghost" href="#story">Our story</a></div>
+      <div class="proof"><div><b>4.8 / 5</b>from 3,200 reviews</div><div><b>48 hrs</b>roast to doorstep</div><div><b>22</b>partner estates</div></div>
+    </div>
+    <div class="hv">
+      <div class="ph a" style="--g:linear-gradient(160deg,#5b3a26,#2a170d)"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=75" alt="Fresh coffee beans" onerror="this.remove()"></div>
+      <div class="ph b" style="--g:linear-gradient(160deg,#7e9a6a,#3f5a3a)"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=500&q=75" alt="Loose leaf tea" onerror="this.remove()"></div>
+      <div class="stamp">Roasted<br>this week</div>
+    </div>
+  </div>
+</section>
+
+<section class="perks" aria-label="Store benefits"><div class="wrap">
+  <div class="perk"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.600"/><circle cx="17" cy="18" r="1.600"/></svg><div><b>Free delivery</b><span>On orders above ₹999</span></div></div>
+  <div class="perk"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7c0-2 2-3 5-3s5 1 5 3-2 3-5 3-5 1-5 3 2 4 5 4 5-1 5-3"/></svg><div><b>Roasted to order</b><span>Packed within 48 hours</span></div></div>
+  <div class="perk"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.200M4 4v4h4"/></svg><div><b>Easy returns</b><span>Within 7 days, no fuss</span></div></div>
+  <div class="perk"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V8a5 5 0 0 1 10 0v3"/></svg><div><b>Secure payment</b><span>UPI, cards, net banking</span></div></div>
+</div></section>
+
+<section id="shop"><div class="wrap">
+  <div class="shead"><h2>The collection</h2><div class="chips" id="chips" role="group" aria-label="Category"></div></div>
+  <div class="shop">
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><strong style="font:600 1.3rem var(--serif)">Filters</strong><button style="display:flex;justify-content:center;align-items:center;" class="x fbtn" id="fx" aria-label="Close filters">×</button></div>
+      <div class="fg"><h3>Max price</h3><input type="range" id="pr" min="300" max="6000" step="100" value="6000" aria-label="Maximum price"><div class="pv"><span>₹300</span><span id="prv">₹6,000</span></div></div>
+      <div class="fg"><h3>Rating</h3><label><input type="radio" name="rt" value="0" checked> All ratings</label><label><input type="radio" name="rt" value="4"> 4 stars and up</label><label><input type="radio" name="rt" value="4.5"> 4.5 stars and up</label></div>
+      <div class="fg"><h3>Availability</h3><label><input type="checkbox" id="ins"> In stock only</label><label><input type="checkbox" id="sl"> On sale</label></div>
+      <button class="btn ghost full" id="reset">Clear filters</button>
+    </aside>
+    <div>
+      <div class="tool"><button class="btn ghost fbtn" id="fb">Filters</button><span id="rc"></span>
+        <select id="sort" aria-label="Sort products"><option value="feat">Featured</option><option value="pl">Price: low to high</option><option value="ph">Price: high to low</option><option value="rt">Top rated</option></select></div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="ph" style="--g:linear-gradient(150deg,#7a5a3a,#2d1a0e)"><img loading="lazy" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1000&q=75" alt="Pouring fresh coffee" onerror="this.remove()"></div>
+  <div>
+    <h2>Grown slowly. <em>Roasted carefully.</em></h2>
+    <p>We buy directly from 22 family estates across Coorg, Chikmagalur, Wayanad and Munnar, paying above the auction price so growers can keep farming shade-grown crops.</p>
+    <ul><li>Traceable to the estate and harvest year</li><li>Roasted in small batches every Tuesday and Friday</li><li>Compostable packaging with one-way valves</li></ul>
+    <a href="#shop" class="btn clay">Taste the difference</a>
+  </div>
+</div></section>
+
+<section class="rev"><div class="wrap">
+  <h2>Loved by people who care about their cup</h2>
+  <div class="g3">
+    <article class="rc"><div class="stars">★★★★★</div><p>The Coorg Honey Process is the best filter coffee I have had at home. It arrived two days after roasting and smelled incredible.</p><cite>Aditi R.<span>Verified buyer, Bengaluru</span></cite></article>
+    <article class="rc"><div class="stars">★★★★★</div><p>Great packaging, clear brew guides and a fast delivery. The gooseneck kettle feels far more expensive than it is.</p><cite>Karthik S.<span>Verified buyer, Chennai</span></cite></article>
+    <article class="rc"><div class="stars">★★★★☆</div><p>Their Darjeeling first flush is delicate and floral. I would love a larger tin size, but the quality is lovely.</p><cite>Neha M.<span>Verified buyer, Kochi</span></cite></article>
+  </div>
+</div></section>
+
+<section class="news"><div class="wrap">
+  <h2>Join the Brewroom list</h2><p>New roasts, brew tips and early access. No spam, unsubscribe any time.</p>
+  <form class="nf" id="nf" novalidate><input type="email" id="ne" placeholder="Your email address" aria-label="Email address"><button class="btn" type="submit">Subscribe</button></form>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <div class="fgrid">
+    <div><a href="#top" class="logo"><i></i>Brewroom</a><p style="max-width:34ch">Specialty coffee, tea and brewing gear from India's best estates.</p></div>
+    <div><h4>Shop</h4><ul><li><a href="#shop" data-cat="Coffee">Coffee</a></li><li><a href="#shop" data-cat="Tea">Tea</a></li><li><a href="#shop" data-cat="Gear">Gear</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Brew guides</a></li><li><a href="#">Contact</a></li></ul></div>
+    <div><h4>Visit</h4><ul><li>Roastery and café</li><li>Indiranagar, Bengaluru</li><li>hello@brewroom.example</li></ul></div>
+  </div>
+  <div class="legal"><span>© <span id="yr"></span> Brewroom. A fictional store, built as a portfolio demo.</span><span>Privacy · Terms</span></div>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="dh"><h2>Your cart</h2><button class="x" id="dx" aria-label="Close cart">×</button></div>
+  <div class="ship" id="ship"></div>
+  <div class="lines" id="lines"></div>
+  <div class="df" id="df"></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var INR=function(n){return "₹"+Math.round(n).toLocaleString("en-IN")};
+var IMG=function(id,w){return "https://images.unsplash.com/photo-"+id+"?auto=format&fit=crop&w="+(w||700)+"&q=75"};
+
+/* ---------- Data ---------- */
+var P=[
+{id:1,n:"Coorg Honey Process",c:"Coffee",p:549,o:649,r:4.9,rv:412,b:"Bestseller",note:"Stone fruit, honey, milk chocolate",img:"1559056199-641a0ac8b55e",g:"#8a5a3a,#3b2113",v:[["250 g",549],["500 g",999],["1 kg",1850]],opt:"Grind",ch:["Whole bean","Espresso","Filter","French press"],d:"A honey-processed arabica from a shade-grown Coorg estate. Sweet, syrupy and low in acidity. Roasted medium and rested for five days.",stock:1},
+{id:2,n:"Chikmagalur Peaberry",c:"Coffee",p:499,r:4.7,rv:288,note:"Dark chocolate, toasted nuts",img:"1447933601403-0c6688de566e",g:"#6b4a33,#2a170d",v:[["250 g",499],["500 g",899]],opt:"Grind",ch:["Whole bean","Espresso","Filter","French press"],d:"Peaberry beans concentrate flavour into a rounder, bolder cup. A dependable everyday coffee, delicious with milk.",stock:1},
+{id:3,n:"Wayanad Robusta Blend",c:"Coffee",p:399,o:449,r:4.4,rv:197,b:"Sale",note:"Bold, crema-rich, great for milk drinks",img:"1511920170033-f8396924c348",g:"#5a3b27,#20110a",v:[["250 g",399],["500 g",729]],opt:"Grind",ch:["Whole bean","Espresso","Filter"],d:"Fine robusta blended with 30% arabica for body and a thick golden crema. Built for moka pots and espresso.",stock:1},
+{id:4,n:"Monsoon Malabar",c:"Coffee",p:579,r:4.6,rv:154,b:"New",note:"Earthy, spicy, low acid",img:"1442512595331-e89e73853f31",g:"#7a5a3c,#33200f",v:[["250 g",579],["500 g",1050]],opt:"Grind",ch:["Whole bean","Espresso","Filter","French press"],d:"Beans exposed to monsoon winds for weeks, giving a mellow, heavy-bodied cup with notes of cedar and spice.",stock:1},
+{id:5,n:"Munnar Silver Needle",c:"Tea",p:699,r:4.8,rv:233,b:"Bestseller",note:"Soft, honeyed, silky white tea",img:"1544787219-7f47ccb76574",g:"#9fb58a,#4b6a45",v:[["50 g",699],["100 g",1290]],opt:"Format",ch:["Loose leaf","Pyramid bags"],d:"Hand-plucked white tea buds from high-altitude Munnar gardens. Brew at 80°C for a sweet, delicate cup.",stock:1},
+{id:6,n:"Darjeeling First Flush",c:"Tea",p:849,r:4.5,rv:176,note:"Floral, muscatel, bright",img:"1556679343-c7306c1976bc",g:"#c8b46a,#6e7a3c",v:[["50 g",849],["100 g",1590]],opt:"Format",ch:["Loose leaf","Pyramid bags"],d:"The spring harvest from a family garden above 1,800 metres, light-bodied and perfumed.",stock:1},
+{id:7,n:"Nilgiri Masala Chai",c:"Tea",p:329,r:4.8,rv:521,note:"Cardamom, ginger, black pepper",img:"1597318181409-cf64d0b5d8a2",g:"#b9774a,#6a3a1f",v:[["100 g",329],["250 g",749]],opt:"Format",ch:["Loose leaf","Pyramid bags"],d:"Strong Nilgiri CTC with whole cardamom, ginger and cinnamon. Simmer with milk for a proper roadside chai.",stock:1},
+{id:8,n:"Assam Breakfast",c:"Tea",p:359,o:399,r:4.3,rv:142,b:"Sale",note:"Malty, strong, golden",img:"1563822249548-9a72b6353cd1",g:"#b0824f,#5d3a1d",v:[["100 g",359],["250 g",799]],opt:"Format",ch:["Loose leaf","Pyramid bags"],d:"A classic malty Assam, brisk and full-bodied. Stands up to milk and sugar.",stock:0},
+{id:9,n:"Gooseneck Pour-over Kettle",c:"Gear",p:3299,o:3799,r:4.8,rv:301,b:"Sale",note:"1 L, temperature control",img:"1495474472287-4d71bcdd2085",g:"#4c5560,#1f252b",v:[["Matte black",3299],["Brushed steel",3499]],opt:"Plug",ch:["Indian (Type D)"],d:"Variable-temperature electric kettle with a precision spout, hold function and a 1-litre stainless steel body.",stock:1},
+{id:10,n:"Ceramic V60 Dripper Set",c:"Gear",p:1499,r:4.6,rv:219,note:"Dripper, server, 100 filters",img:"1517256064527-09c73fc73e38",g:"#e0d6c6,#9b8870",v:[["Set of 3",1499]],opt:"Colour",ch:["White","Charcoal","Terracotta"],d:"A hand-glazed ceramic dripper with a heat-retaining glass server and a pack of 100 paper filters.",stock:1},
+{id:11,n:"Burr Hand Grinder",c:"Gear",p:4999,r:4.9,rv:388,b:"Bestseller",note:"48 mm steel burrs, 40 clicks",img:"1520970014086-2208d157c9e2",g:"#6a6f76,#2b2f34",v:[["Standard",4999]],opt:"Finish",ch:["Graphite","Silver"],d:"Stainless steel conical burrs and a smooth crank deliver consistent grounds for espresso through French press.",stock:1},
+{id:12,n:"Double-wall Glass Mugs",c:"Gear",p:899,r:4.5,rv:127,note:"Set of two, 250 ml",img:"1514228742587-6b1558fcf93d",g:"#d8cdb8,#a39379",v:[["Set of 2",899],["Set of 4",1690]],opt:"Size",ch:["250 ml"],d:"Borosilicate double-wall mugs keep drinks hot while staying cool to the touch. Dishwasher safe.",stock:1}
+];
+var S={cat:"all",q:"",max:6000,rt:0,ins:false,sl:false,sort:"feat"};
+var cart=load("br_cart",[]),wish=load("br_wish",[]);
+function load(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function save(){try{localStorage.setItem("br_cart",JSON.stringify(cart));localStorage.setItem("br_wish",JSON.stringify(wish))}catch(e){}}
+function byId(i){return P.filter(function(x){return x.id===i})[0]}
+function art(p,cls){var c=p.g.split(",");return '<div class="ph '+(cls||"")+'" style="--g:linear-gradient(145deg,'+c[0]+','+c[1]+')"><span>'+p.n+'</span><img loading="lazy" src="'+IMG(p.img)+'" alt="'+p.n+'" onerror="this.remove()"></div>'}
+function stars(r){var f=Math.round(r);return "★★★★★".slice(0,f)+"☆☆☆☆☆".slice(0,5-f)}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove("on")},2400)}
+
+/* ---------- Catalogue ---------- */
+var CATS=["all","Coffee","Tea","Gear"];
+$("#chips").innerHTML=CATS.map(function(c){return '<button class="chip" data-c="'+c+'" aria-pressed="'+(c==="all")+'">'+(c==="all"?"All":c)+'</button>'}).join("");
+function setCat(c){S.cat=c;$$(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===c)});render()}
+$("#chips").onclick=function(e){var b=e.target.closest(".chip");if(b)setCat(b.dataset.c)};
+$$("[data-cat]").forEach(function(a){a.addEventListener("click",function(){setCat(a.dataset.cat)})});
+function list(){var r=P.filter(function(p){
+ return (S.cat==="all"||p.c===S.cat)&&p.p<=S.max&&p.r>=S.rt&&(!S.ins||p.stock)&&(!S.sl||p.o)&&(!S.q||(p.n+" "+p.c+" "+p.note).toLowerCase().indexOf(S.q)>-1)});
+ if(S.sort==="pl")r.sort(function(a,b){return a.p-b.p});
+ if(S.sort==="ph")r.sort(function(a,b){return b.p-a.p});
+ if(S.sort==="rt")r.sort(function(a,b){return b.r-a.r});
+ return r}
+function render(){var r=list();$("#rc").textContent=r.length+(r.length===1?" product":" products");
+ $("#grid").innerHTML=r.length?r.map(function(p){var w=wish.indexOf(p.id)>-1;
+ return '<article class="card">'+(p.stock?(p.b?'<span class="bdg'+(p.b==="Sale"?" sale":"")+'">'+p.b+'</span>':''):'<span class="bdg out">Sold out</span>')+
+ '<button class="wish" data-w="'+p.id+'" aria-pressed="'+w+'" aria-label="Save '+p.n+' to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9.2C1.800 7 4 4 7 4c2 0 3.500 1 5 3 1.500-2 3-3 5-3 3 0 5.200 3 4 6.800-2 4.800-9 9.200-9 9.200Z"/></svg></button>'+
+ '<div data-q="'+p.id+'">'+art(p)+'</div><button class="btn clay quick" data-a="'+p.id+'"'+(p.stock?'':' disabled')+'>Quick add</button>'+
+ '<div class="meta"><span class="cat">'+p.c+'</span><h3 data-q="'+p.id+'">'+p.n+'</h3><span class="note">'+p.note+'</span><div class="stars">'+stars(p.r)+'<small>'+p.r+' ('+p.rv+')</small></div><div class="pr">'+INR(p.p)+(p.o?'<s>'+INR(p.o)+'</s>':'')+(p.v.length>1?'<small style="font-weight:500;color:var(--muted)"> from</small>':'')+'</div></div></article>'}).join("")
+ :'<div class="empty"><h3>Nothing matched</h3><p>Try a different search or clear your filters.</p></div>';
+ $("#wc").textContent=wish.length||""}
+$("#grid").onclick=function(e){var w=e.target.closest("[data-w]"),a=e.target.closest("[data-a]"),q=e.target.closest("[data-q]");
+ if(w){var id=+w.dataset.w,i=wish.indexOf(id);if(i>-1){wish.splice(i,1);toast("Removed from wishlist")}else{wish.push(id);toast("Saved to wishlist")}save();render()}
+ else if(a){var p=byId(+a.dataset.a);addCart(p.id,0,p.ch[0],1);toast(p.n+" added to cart")}
+ else if(q)openQV(+q.dataset.q)};
+$("#q").oninput=function(){S.q=this.value.trim().toLowerCase();render()};
+$("#sort").onchange=function(){S.sort=this.value;render()};
+$("#pr").oninput=function(){S.max=+this.value;$("#prv").textContent=INR(S.max);render()};
+$$("[name=rt]").forEach(function(r){r.onchange=function(){S.rt=+this.value;render()}});
+$("#ins").onchange=function(){S.ins=this.checked;render()};$("#sl").onchange=function(){S.sl=this.checked;render()};
+$("#reset").onclick=function(){S={cat:"all",q:"",max:6000,rt:0,ins:false,sl:false,sort:"feat"};$("#q").value="";$("#pr").value=6000;$("#prv").textContent="₹6,000";$("#ins").checked=$("#sl").checked=false;$("[name=rt]").checked=true;$("#sort").value="feat";setCat("all")};
+$("#wb").onclick=function(){S.cat="all";var ids=wish;if(!ids.length){toast("Your wishlist is empty. Tap a heart to save items.");return}
+ var r=P.filter(function(p){return ids.indexOf(p.id)>-1});$("#grid").innerHTML="";S.q="";$("#rc").textContent=r.length+" saved";
+ $("#grid").innerHTML=r.map(function(p){return '<article class="card"><button class="wish" data-w="'+p.id+'" aria-pressed="true" aria-label="Remove from wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9.2C1.800 7 4 4 7 4c2 0 3.500 1 5 3 1.500-2 3-3 5-3 3 0 5.200 3 4 6.800-2 4.800-9 9.200-9 9.200Z"/></svg></button><div data-q="'+p.id+'">'+art(p)+'</div><div class="meta"><span class="cat">'+p.c+'</span><h3 data-q="'+p.id+'">'+p.n+'</h3><div class="pr">'+INR(p.p)+'</div></div></article>'}).join("");
+ location.hash="#shop";$$(".chip").forEach(function(b){b.setAttribute("aria-pressed","false")})};
+$("#sb").onclick=function(){$("#search").classList.toggle("on");$("#q").focus()};
+var F=$("#filters");$("#fb").onclick=function(){F.classList.add("on");show(null)};$("#fx").onclick=function(){F.classList.remove("on");hide()};
+$("#mb").onclick=function(){F.classList.add("on");show(null)};
+
+/* ---------- Overlay helpers ---------- */
+var ov=$("#ov");function show(){ov.classList.add("on");document.body.style.overflow="hidden"}
+function hide(){ov.classList.remove("on");["#drawer","#modal"].forEach(function(s){$(s).classList.remove("on");$(s).setAttribute("aria-hidden","true")});F.classList.remove("on");document.body.style.overflow=""}
+ov.onclick=hide;document.addEventListener("keydown",function(e){if(e.key==="Escape")hide()});
+
+/* ---------- Quick view ---------- */
+var cur,curV,curO,curQ;
+function openQV(id){cur=byId(id);curV=0;curO=cur.ch[0];curQ=1;drawQV();$("#modal").classList.add("on");$("#modal").setAttribute("aria-hidden","false");show()}
+function drawQV(){var p=cur;$("#modal").innerHTML='<button class="x" data-close aria-label="Close">×</button><div class="qv">'+art(p)+'<div class="qb"><span class="cat">'+p.c+'</span><h2>'+p.n+'</h2><div class="stars">'+stars(p.r)+'<small>'+p.r+' from '+p.rv+' reviews</small></div><div class="pp">'+INR(p.v[curV][1])+(p.o&&curV===0?' <s style="font-weight:500;color:var(--muted);font-size:1rem">'+INR(p.o)+'</s>':'')+'</div><p>'+p.d+'</p>'+
+ '<div class="opt"><b>'+(p.c==="Gear"?"Option":"Size")+'</b><div class="opts" id="ov1">'+p.v.map(function(v,i){return '<button data-v="'+i+'" aria-pressed="'+(i===curV)+'">'+v[0]+'</button>'}).join("")+'</div></div>'+
+ '<div class="opt"><b>'+p.opt+'</b><div class="opts" id="ov2">'+p.ch.map(function(c){return '<button data-o="'+c+'" aria-pressed="'+(c===curO)+'">'+c+'</button>'}).join("")+'</div></div>'+
+ '<div class="buyrow"><div class="qty"><button data-d="-1" aria-label="Decrease">−</button><output>'+curQ+'</output><button data-d="1" aria-label="Increase">+</button></div><button class="btn clay" data-add'+(p.stock?'':' disabled')+'>'+(p.stock?'Add to cart':'Sold out')+'</button></div>'+
+ '<div class="facts"><span>Free delivery above ₹999</span><span>Roasted and packed within 48 hours</span><span>7-day returns on unopened items</span></div></div></div>'}
+$("#modal").onclick=function(e){var t=e.target;
+ if(t.closest("[data-close]"))return hide();
+ var v=t.closest("[data-v]"),o=t.closest("[data-o]"),d=t.closest("[data-d]"),a=t.closest("[data-add]");
+ if(v){curV=+v.dataset.v;drawQV()}else if(o){curO=o.dataset.o;drawQV()}
+ else if(d){curQ=Math.min(10,Math.max(1,curQ+ +d.dataset.d));drawQV()}
+ else if(a){addCart(cur.id,curV,curO,curQ);hide();toast(cur.n+" added to cart");setTimeout(openCart,250)}};
+
+/* ---------- Cart ---------- */
+function addCart(id,v,o,q){var k=id+"|"+v+"|"+o,l=cart.filter(function(x){return x.k===k})[0];
+ if(l)l.q=Math.min(10,l.q+q);else cart.push({k:k,id:id,v:v,o:o,q:q});save();drawCart();var c=$("#cc");c.classList.add("bump");setTimeout(function(){c.classList.remove("bump")},300)}
+var coupon=null,FREE=999,GST=.05,SHIP=79;
+function totals(){var sub=0;cart.forEach(function(l){sub+=byId(l.id).v[l.v][1]*l.q});
+ var disc=coupon?Math.round(sub*coupon):0,after=sub-disc,ship=!cart.length||after>=FREE?0:SHIP,gst=Math.round(after*GST);
+ return {sub:sub,disc:disc,ship:ship,gst:gst,total:after+ship+gst,after:after}}
+function drawCart(){var n=cart.reduce(function(s,l){return s+l.q},0);$("#cc").textContent=n||"";var T=totals();
+ var rem=Math.max(0,FREE-T.after);$("#ship").innerHTML=cart.length?(rem>0?'Add <b>'+INR(rem)+'</b> more for free delivery':'You have unlocked <b>free delivery</b>')+'<div class="bar2"><i style="width:'+Math.min(100,T.after/FREE*100)+'%"></i></div>':'Free delivery on orders above ₹999';
+ $("#lines").innerHTML=cart.length?cart.map(function(l){var p=byId(l.id),pr=p.v[l.v][1];
+ return '<div class="line">'+art(p)+'<div><h4>'+p.n+'</h4><small>'+p.v[l.v][0]+' · '+l.o+'</small><div class="qty"><button data-c="'+l.k+'" data-d="-1" aria-label="Decrease">−</button><output>'+l.q+'</output><button data-c="'+l.k+'" data-d="1" aria-label="Increase">+</button></div></div><div><div class="lp">'+INR(pr*l.q)+'</div><button class="rm" data-rm="'+l.k+'">Remove</button></div></div>'}).join("")
+ :'<div class="emptyc"><h3>Your cart is empty</h3><p>Fresh coffee is only a click away.</p><br><button class="btn clay" data-close>Start shopping</button></div>';
+ $("#df").style.display=cart.length?"":"none";
+ $("#df").innerHTML='<div class="cp"><input id="cpi" placeholder="Coupon code" aria-label="Coupon code" value="'+(coupon?"BREW10":"")+'"><button id="cpb">Apply</button></div><div class="cpm '+(coupon?"ok":"")+'" id="cpm">'+(coupon?"BREW10 applied: 10% off":"Try BREW10")+'</div><div class="sum"><div><span>Subtotal</span><span>'+INR(T.sub)+'</span></div>'+(T.disc?'<div><span>Discount</span><span>−'+INR(T.disc)+'</span></div>':'')+'<div><span>Shipping</span><span>'+(T.ship?INR(T.ship):"Free")+'</span></div><div><span>GST (5%)</span><span>'+INR(T.gst)+'</span></div><div class="t"><span>Total</span><span>'+INR(T.total)+'</span></div></div><button class="btn clay full" id="go">Checkout securely</button>'}
+$("#lines").onclick=function(e){var c=e.target.closest("[data-c]"),r=e.target.closest("[data-rm]");
+ if(e.target.closest("[data-close]"))return hide();
+ if(c){var l=cart.filter(function(x){return x.k===c.dataset.c})[0];l.q=Math.min(10,l.q+ +c.dataset.d);if(l.q<1)cart=cart.filter(function(x){return x!==l});save();drawCart()}
+ if(r){cart=cart.filter(function(x){return x.k!==r.dataset.rm});save();drawCart()}};
+$("#df").onclick=function(e){if(e.target.id==="cpb"){var v=$("#cpi").value.trim().toUpperCase();if(v==="BREW10"){coupon=.1;drawCart()}else{coupon=null;drawCart();var m=$("#cpm");m.className="cpm bad";m.textContent="That code is not valid"}}
+ if(e.target.id==="go")openCO()};
+function openCart(){drawCart();$("#drawer").classList.add("on");$("#drawer").setAttribute("aria-hidden","false");show()}
+$("#cb").onclick=openCart;$("#dx").onclick=hide;
+
+/* ---------- Checkout ---------- */
+function openCO(){hide();var T=totals();
+ $("#modal").innerHTML='<button class="x" data-close aria-label="Close">×</button><form class="co" id="cof" novalidate><h2>Checkout</h2><div><div class="f2"><div class="fld"><label for="cn">Full name</label><input id="cn" autocomplete="name"><div class="e"></div></div><div class="fld"><label for="cp">Mobile</label><input id="cp" type="tel" autocomplete="tel" placeholder="98470 12345"><div class="e"></div></div></div><div class="fld"><label for="ce">Email</label><input id="ce" type="email" autocomplete="email"><div class="e"></div></div><div class="fld"><label for="ca">Address</label><input id="ca" autocomplete="street-address"><div class="e"></div></div><div class="f2"><div class="fld"><label for="cc2">City</label><input id="cc2" autocomplete="address-level2"><div class="e"></div></div><div class="fld"><label for="cz">PIN code</label><input id="cz" inputmode="numeric" maxlength="6" autocomplete="postal-code"><div class="e"></div></div></div><div class="pay" role="radiogroup" aria-label="Payment method"><label><input type="radio" name="pm" value="UPI" checked> UPI (GPay, PhonePe, Paytm)</label><label><input type="radio" name="pm" value="Card"> Credit or debit card</label><label><input type="radio" name="pm" value="COD"> Cash on delivery</label></div></div>'+
+ '<div class="os"><h3>Order summary</h3>'+cart.map(function(l){var p=byId(l.id);return '<div class="li"><div>'+p.n+' × '+l.q+'<br><span>'+p.v[l.v][0]+' · '+l.o+'</span></div><b>'+INR(p.v[l.v][1]*l.q)+'</b></div>'}).join("")+
+ '<hr style="border:0;border-top:1px solid var(--line);margin:10px 0"><div class="li"><span>Subtotal</span>'+INR(T.sub)+'</div>'+(T.disc?'<div class="li"><span>Discount</span>−'+INR(T.disc)+'</div>':'')+'<div class="li"><span>Shipping</span>'+(T.ship?INR(T.ship):"Free")+'</div><div class="li"><span>GST</span>'+INR(T.gst)+'</div><div class="li" style="font-size:1.15rem;font-weight:800;border-top:1px solid var(--line);margin-top:6px;padding-top:12px"><span style="color:var(--ink)">Total</span>'+INR(T.total)+'</div><button class="btn clay full" type="submit" style="margin-top:16px">Place order · '+INR(T.total)+'</button><p style="font-size:.8rem;color:var(--muted);margin-top:10px;text-align:center">Demo only. No payment is taken.</p></div></form>';
+ $("#modal").classList.add("on");$("#modal").setAttribute("aria-hidden","false");show();
+ $("#cof").onsubmit=function(e){e.preventDefault();var ok=true;
+  function chk(id,test,msg){var el=$("#"+id),er=el.parentNode.querySelector(".e"),good=test(el.value.trim());el.classList.toggle("inv",!good);er.textContent=good?"":msg;if(!good&&ok){el.focus()}ok=ok&&good}
+  chk("cn",function(v){return v.length>1},"Enter your full name");
+  chk("cp",function(v){return /^(\+91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}$/.test(v)},"Enter a valid 10-digit mobile number");
+  chk("ce",function(v){return /^\S+@\S+\.\S+$/.test(v)},"Enter a valid email");
+  chk("ca",function(v){return v.length>5},"Enter your delivery address");
+  chk("cc2",function(v){return v.length>1},"Enter your city");
+  chk("cz",function(v){return /^[1-9]\d{5}$/.test(v)},"Enter a 6-digit PIN code");
+  if(!ok)return;
+  var id="BR-"+Math.random().toString(36).slice(2,8).toUpperCase(),nm=$("#cn").value.trim().split(" ")[0],em=$("#ce").value.trim();
+  cart=[];coupon=null;save();drawCart();
+  $("#modal").innerHTML='<button class="x" data-close aria-label="Close">×</button><div class="ok"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#dce8d8"/><path d="M19 33l9 9 17-20" stroke="#3f6a3b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Thank you, '+nm+'</h2><p>Your order is confirmed and will be roasted and packed within 48 hours.</p><p>A receipt is on its way to '+em+'.</p><div class="oid">'+id+'</div><br><button class="btn clay" data-close>Continue shopping</button></div>'}};
+$("#modal").addEventListener("click",function(e){if(e.target.closest("[data-close]"))hide()});
+
+/* ---------- Newsletter, init ---------- */
+$("#nf").onsubmit=function(e){e.preventDefault();var i=$("#ne");if(!/^\S+@\S+\.\S+$/.test(i.value.trim())){i.focus();i.placeholder="Enter a valid email";i.value="";return}this.innerHTML='<strong>You are on the list. Welcome to Brewroom.</strong>'};
+$("#yr").textContent=new Date().getFullYear();
+render();drawCart();
+})();
+</script>
+</body>
+</html>
